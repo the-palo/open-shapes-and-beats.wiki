@@ -42,5 +42,9 @@ Let's start with the buttons on top.
 ## The Other Top Buttons
 These are mostly self explanatory, but I'll still explain anyway.
 
-- **Export Level** - Yeah lmaoooo
-- **tEST** - githubsucks
+- **Export Level** - Exports your level to be imported into OS&B (in gameplay)! **.osb editor files cannot be imported ingame. Use .obz files to import ingame. Only .osb files can be loaded in the editor.**
+- **Change Song** - Changes your level song to a music file. (You may need to do this every level load!)
+- **New Level** - Creates a new level.
+- **Save As...** - Saves your level as a new file.
+- **Save Level** - Saves your level.
+- **X** - Return to main menu.
