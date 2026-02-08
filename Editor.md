@@ -8,9 +8,10 @@ The Editor consists of a timeline with layers and buttons.
 <img alt="image" src="https://github.com/user-attachments/assets/02a38761-45b9-4ff1-ae2f-6f898ae8de8e" />
 
 Let's start with the buttons on top.
+
 <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/54e739b4-1e3e-4863-96ed-2b76be6c6862" />
-**Play Button**
-Click it to toggle playback.
+
+**Play Button** - Click it to toggle playback.
 
 <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/2e93b669-915a-425e-b911-1a02db0530f4" />
 **Record Button**
