@@ -39,6 +39,9 @@ Let's start with the buttons on top.
 **Timeline Visibility** - Click this to make the timeline invisible or visible. (Useful for recording or previewing levels)
 
 
+Create a new layer in the timeline by pressing the "ADD LAYER" button.
+(See: ----)
+
 ## The Other Top Buttons
 These are mostly self explanatory, but I'll still explain anyway.
 
