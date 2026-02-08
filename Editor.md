@@ -41,7 +41,7 @@ Let's start with the buttons on top.
 
 ***
 
-Create a new layer in the timeline by pressing the "ADD LAYER" button.
+Create a new layer in the timeline by pressing the **Add Layer** button.
 (See: ----)
 
 ## The Other Top Buttons
