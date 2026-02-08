@@ -37,3 +37,10 @@ Let's start with the buttons on top.
 <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/27fbe371-560f-4ba5-ae60-1b7760d07cfe" />
 
 **Timeline Visibility** - Click this to make the timeline invisible or visible. (Useful for recording or previewing levels)
+
+
+## The Other Top Buttons
+These are mostly self explanatory, but I'll still explain anyway.
+
+- **Export Level** - Yeah lmaoooo
+- **tEST** - githubsucks
