@@ -7,7 +7,7 @@ All the Editor positions are screen positions. The max X position, for example, 
 
 Every time-related field is in milliseconds (ms), so 1000ms is 1 second.
 
-## The Timeline
+# The Timeline
 The Editor consists of a timeline with layers and buttons.
 <img alt="image" src="https://github.com/user-attachments/assets/02a38761-45b9-4ff1-ae2f-6f898ae8de8e" />
 
@@ -60,12 +60,12 @@ These are mostly self explanatory, but I'll still explain anyway.
 
 ***
 
-## Layers and Objects
+# Layers and Objects
 Each layer contains multiple objects that appear ingame.
 
 Unlike other Editors, OS&B objects can only be created using recording.
 
-### Putting Objects in the Timeline
+## Putting Objects in the Timeline
 First, you need to set the object you wanna record!
 
 Right-click the "OBJ" button and select your object.
@@ -76,10 +76,19 @@ Then, click the "Bind Key" button and press any key you want to record the objec
 
 Afterwards, press the Record button and press your key whenever you want your object to appear.
 
-### Object Parameters
+Once an object is put in the timeline, you can modify it after the fact by clicking it and changing its individual parameters.
+You can drag an object along the timeline to move its time position, and you can drag its ends to change the Warning and Duration of the object.
+And, to delete an object from the timeline, you right-click it.
+
+## Layer Settings
+Apart from the OBJ and Bind Key buttons, there's another button named "Clear". What it does is remove all the objects from the layer.
+
+(More layer settings are coming soon! (maybe))
+
+## Object Parameters
 You're probably thinking: _"Oh no... Object parameters has its OWN SECTION!??!? How complicated is this!?"_
 
-Depending on how you've looked at this, you either already know its complicated, or you're a past Premiere user and already know the pain.
+Depending on how you've looked at this, you either already know its complicated (judging by the past 506 paragraphs), or you're a past Premiere user and already know the pain.
 
 Each field can be either:
 - Text
